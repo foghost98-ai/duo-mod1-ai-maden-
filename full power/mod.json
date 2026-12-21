@@ -1,0 +1,8 @@
+{
+  "name": "omni-duo",
+  "displayName": "Omni-Ammo Duo",
+  "author": "Player",
+  "description": "Позволяет турели Дуо стрелять абсолютно всеми ресурсами в игре, включая модовые.",
+  "version": "1.0",
+  "minGameVersion": "146"
+}
